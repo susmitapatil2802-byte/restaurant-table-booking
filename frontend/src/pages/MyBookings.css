@@ -1,0 +1,68 @@
+.my-bookings-container {
+  padding-top: 80px; 
+  min-height: 100vh;
+  background: url("https://images.unsplash.com/photo-1555396273-367ea4eb4db5") center/cover no-repeat;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 60px 20px;
+}
+
+.my-bookings-title {
+  font-size: 42px;
+  color: #ffffff;
+  margin-bottom: 40px;
+  text-shadow: 2px 4px 15px rgba(0,0,0,0.9);
+  letter-spacing: 1px;
+}
+
+.booking-card {
+  width: 700px;
+  background: rgba(255, 255, 255, 0.85);  /* Slightly softer glass */
+  padding: 35px 45px;
+  margin-bottom: 30px;
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+  backdrop-filter: blur(8px);
+  transition: 0.3s ease;
+}
+
+.booking-card:hover {
+  transform: scale(1.02);
+}
+
+/* 🔥 FIXED TEXT VISIBILITY */
+.booking-card p {
+  font-size: 20px;
+  font-weight: 700;        /* Stronger */
+  color: #111;             /* Darker black */
+  margin: 10px 0;
+  letter-spacing: 0.5px;
+}
+
+/* Optional: Add label style effect */
+.booking-card p span {
+  color: #555;
+  font-weight: 600;
+}
+
+.cancel-btn{
+background:#e53935;
+color:white;
+border:none;
+padding:8px 15px;
+border-radius:5px;
+cursor:pointer;
+}
+
+.cancel-btn:hover{
+background:#c62828;
+}
+
+.paid-btn{
+background:#4caf50;
+color:white;
+border:none;
+padding:8px 15px;
+border-radius:5px;
+}
